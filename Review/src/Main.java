@@ -44,7 +44,7 @@ public class Main {
         String name = sc.nextLine();
 
         a.agenda.forEach((k, v) -> {
-            if (k.equals(name)){
+            if (k.equalsIgnoreCase(name)){
                 System.out.println("Number: "+v);
             }
         });
@@ -85,10 +85,12 @@ public class Main {
         for (int i = 0; i < words.size(); i++) {
             times = 0;
             for (String word : words) {
-                wordCounter.put(words.get(i), times);
                 if (words.get(i).equals(word)) {
                     times += 1;
                 }
+                wordCounter.put(words.get(i), times);
+
+                System.out.println(word);
             }
         }
 
